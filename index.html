@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Vachaspati Dinbandhu • Software Developer</title>
+    <meta
+      name="description"
+      content="Explore Vachaspati Dinbandhu’s web development and computer vision projects, try a résumé builder and get in touch. Based in Kolkata, India."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      try {
+        if (localStorage.getItem("vd-theme") === "dark") document.documentElement.dataset.theme = "dark";
+      } catch {}
+    </script>
+  </head>
+  <body id="home">
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <linearGradient id="brand" x1="0" x2="1" y1=".7" y2="0">
+          <stop stop-color="#5224e2" />
+          <stop offset="1" stop-color="#459aff" />
+        </linearGradient>
+        <linearGradient id="violet">
+          <stop stop-color="#ab52fa" />
+          <stop offset="1" stop-color="#6830e9" />
+        </linearGradient>
+        <linearGradient id="shine" x1="0" y1="0" x2=".85" y2="1">
+          <stop stop-color="#66baff" />
+          <stop offset=".48" stop-color="#ae85fc" />
+          <stop offset="1" stop-color="#ffb160" />
+        </linearGradient>
+      </defs>
+      <symbol id="logo" viewBox="0 0 52 46">
+        <path fill="url(#violet)" d="M2 5Q2 2 6 2H13Q18 2 20 8L31 37Q27 47 19 42Q16 40 14 34Z" />
+        <path fill="#511bbd" d="M18 40 14 30 20 9 26 23Z" />
+        <path fill="url(#brand)" d="M17 39 30 8Q32 2 38 2H47Q51 2 49 7L33 39Q26 50 17 39" />
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14" /></symbol>
+      <symbol id="mail" viewBox="0 0 24 24">
+        <rect x="2" y="4" width="20" height="16" rx="3" />
+        <path d="m3 6 9 7 9-7" />
+      </symbol>
+      <symbol id="pin" viewBox="0 0 24 24">
+        <path d="M20 10q0 5-8 12-8-7-8-12a8 8 0 0 1 16 0Z" />
+        <circle cx="12" cy="10" r="2.6" />
+      </symbol>
+      <symbol id="shineIcon" viewBox="0 0 40 40">
+        <path fill="url(#shine)" d="M20 0Q22 18 37 20Q22 21 20 40Q18 22 3 20Q18 18 20 0Z" />
+      </symbol>
+      <symbol id="plane" viewBox="0 0 88 80">
+        <path d="M4 29 83 4 49 73 35 45 17 61 22 37Z M22 37 83 4 35 45 17 61" />
+      </symbol>
+    </svg>
+    <a class="skip" href="#intro">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="logo" href="#home"
+          ><svg aria-hidden="true"><use href="#logo" /></svg>Vachaspati</a
+        >
+        <nav id="nav" aria-label="Main">
+          <a href="#home" aria-current="location">Home</a><a href="#projects">Projects</a
+          ><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a>
+        </nav>
+        <div class="utilities">
+          <button class="round theme" aria-label="Dark mode" aria-pressed="false">
+            <svg class="icon" aria-hidden="true">
+              <path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z" /></svg
+            ><svg class="icon" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5" />
+            </svg>
+          </button>
+          <a class="primary cv" download="Vachaspati-Dinbandhu.pdf" href="Vachaspati-Dinbandhu.pdf"
+            ><svg class="icon" aria-hidden="true">
+              <path d="M12 2v13m-6-6 6 6 6-6M3 15v5q0 1 1 1h16q1 0 1-1v-5" /></svg
+            >Download CV</a
+          >
+          <button class="round menu" aria-controls="nav" aria-expanded="false" aria-label="Navigation">
+            <svg class="icon" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" /></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="intro" class="wrap">
+      <section class="hero">
+        <div class="bio">
+          <div class="hello">Hello, I’m <span aria-hidden="true">👋</span></div>
+          <h1>
+            Vachaspati<br /><span>Dinbandhu</span
+            ><svg viewBox="0 0 62 57" aria-hidden="true"><path d="m6 27 7-21M24 35 45 15M34 51 56 46" /></svg>
+          </h1>
+          <div class="role">Software Developer <em></em> BCA Student</div>
+          <p>
+            I build full-stack web apps and computer vision tools, from a job portal to an AI system that
+            identifies livestock.
+          </p>
+          <div class="actions">
+            <a class="primary" href="#projects"
+              >View My Work <svg class="icon" aria-hidden="true"><use href="#arrow" /></svg></a
+            ><a class="outline" href="#about"
+              >About Me <svg class="icon" aria-hidden="true"><use href="#arrow" /></svg
+            ></a>
+          </div>
+          <div class="social">
+            <a
+              class="round"
+              aria-label="LinkedIn profile"
+              href="https://www.linkedin.com/in/vachaspati-dinbandhu-205818357/"
+              >in</a
+            ><a class="round" aria-label="GitHub profile" title="GitHub" href="https://github.com/vachaspati-dinbandhu" target="_blank" rel="noopener noreferrer">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" /></svg>
+            </a>
+            <a class="round" aria-label="Email Vachaspati" href="mailto:vachaspati194@gmail.com"
+              ><svg class="icon" aria-hidden="true"><use href="#mail" /></svg
+            ></a>
+            <span class="location"
+              ><svg class="icon" aria-hidden="true"><use href="#pin" /></svg>Kolkata, India</span
+            >
+          </div>
+        </div>
+        <div class="art">
+          <div class="dots"></div>
+          <img
+            class="portrait"
+            src="me.png"
+            alt="Illustration of Vachaspati working at his laptop"
+            fetchpriority="high"
+            width="1312"
+            height="1199"
+          />
+          <svg class="doodles" viewBox="0 0 600 550" aria-hidden="true">
+            <g
+              stroke="currentColor"
+              fill="none"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="3.1"
+            >
+              <use href="#plane" x="509" y="86" width="78" height="72" transform="rotate(-7 542 120)" />
+              <path stroke-dasharray="6 8" stroke-width="2.3" d="M524 150c-18 38-45 26-32 16s55 32-3 54" />
+              <path d="M79 231q4 34 61 29l-14-10m14 10-13 13" />
+              <path d="M161 100q1 12 12 14-11 2-12 15-2-13-13-15 11-2 13-14Z" />
+            </g>
+            <circle cx="31" cy="321" r="14" stroke="url(#violet)" stroke-width="6" fill="none" />
+            <circle cx="549" cy="258" r="6" fill="#9060fd" />
+            <circle cx="10" cy="250" r="5" fill="#b892ff" />
+            <use href="#shineIcon" x="544" y="277" width="47" height="47" />
+            <use href="#shineIcon" x="179" y="34" width="25" height="25" />
+          </svg>
+          <div class="note" aria-hidden="true">Powered by<br />curiosity</div>
+          <div class="float react"><img alt="" src="icons/react.svg" /></div>
+          <div class="float py"><img alt="" src="icons/python.svg" /></div>
+        </div>
+      </section>
+      <div class="stack" aria-label="Technologies I use">
+        <div class="stackTitle">
+          My tech stack
+          <svg viewBox="0 0 48 24" aria-hidden="true"><path d="M2 7q18 13 42 3L32 4m12 6-10 11" /></svg>
+        </div>
+        <ul>
+          <li><img src="icons/react.svg" width="32" height="32" alt="" />React</li>
+          <li><img src="icons/javascript.svg" width="32" height="32" alt="" />JavaScript</li>
+          <li><img src="icons/python.svg" width="32" height="32" alt="" />Python</li>
+          <li><img src="icons/nodejs.svg" width="32" height="32" alt="" />Node.js</li>
+          <li><img src="icons/mongodb.svg" width="32" height="32" alt="" />MongoDB</li>
+          <li><img src="icons/java.svg" width="32" height="32" alt="" />Java</li>
+          <li><img src="icons/git.svg" width="32" height="32" alt="" />Git</li>
+        </ul>
+      </div>
+      <section id="projects">
+        <div class="row">
+          <h2>
+            Selected Projects <svg aria-hidden="true"><use href="#shineIcon" /></svg>
+          </h2>
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button aria-pressed="true" data-filter="all">All</button
+            ><button aria-pressed="false" data-filter="web">Web Apps</button
+            ><button aria-pressed="false" data-filter="ai">AI / ML</button
+            ><button aria-pressed="false" data-filter="demo">Live Demo</button>
+          </div>
+        </div>
+        <div class="projects">
+          <article data-category="web">
+            <div class="cover bridge" role="img" aria-label="Opportunity Bridge concept mockup"></div>
+            <div class="details">
+              <span class="type">Full-stack web app</span>
+              <h3>Opportunity Bridge</h3>
+              <p>A job portal where applicants can prepare a résumé and employers can find candidates.</p>
+              <ul class="tags">
+                <li>React</li>
+                <li>Node.js</li>
+                <li>MongoDB</li>
+              </ul>
+              <button class="textLink" data-open="portal">
+                Explore project <svg class="icon" aria-hidden="true"><use href="#arrow" /></svg>
+              </button>
+            </div>
+          </article>
+          <article data-category="ai">
+            <div
+              class="cover cattle"
+              role="img"
+              aria-label="Cattle and buffalo classification concept mockup"
+            ></div>
+            <div class="details">
+              <span class="type">Computer vision · SIH 2025</span>
+              <h3>Animal Classification</h3>
+              <p>An image classifier that helps distinguish cattle from buffalo using a single photo.</p>
+              <ul class="tags">
+                <li>Python</li>
+                <li>OpenCV</li>
+                <li>MediaPipe</li>
+              </ul>
+              <button class="textLink" data-open="animal">
+                Explore project <svg class="icon" aria-hidden="true"><use href="#arrow" /></svg>
+              </button>
+            </div>
+          </article>
+          <article data-category="web demo">
+            <div class="cover builder" aria-hidden="true">
+              <div class="mockheader">
+                <svg><use href="#logo" /></svg>Résumé Studio
+              </div>
+              <div class="mocktext">
+                Make your<br />first résumé<span>.</span><small>+ &nbsp; Create résumé</small>
+              </div>
+              <div class="paper">
+                <div></div>
+                <i></i><i></i><b></b><i></i><i></i><i></i><b></b><i></i><i></i><i></i>
+              </div>
+              <div class="pencil"></div>
+              <span>✦</span>
+            </div>
+            <div class="details">
+              <span class="type">Interactive demo</span>
+              <h3>Résumé Builder</h3>
+              <p>
+                Try a small version of the portal’s résumé tool. Fill in your details and print a one-page CV.
+              </p>
+              <ul class="tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+              <button class="textLink" data-open="resume">
+                Try the builder <svg class="icon" aria-hidden="true"><use href="#arrow" /></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="skills">
+        <div class="sketch">
+          <img src="ideas.png" width="1254" height="1254" alt="" loading="lazy" /><svg
+            class="crown"
+            viewBox="0 0 68 60"
+            aria-hidden="true"
+          >
+            <path d="M4 6 23 28 32 3 44 28 64 6 55 50Q32 44 13 50Z" />
+          </svg>
+          <div class="note">
+            Sketch it.<br />Build it.<svg viewBox="0 0 54 40">
+              <path d="M48 3Q42 32 5 27l13-8M5 27l10 9" />
+            </svg>
+          </div>
+        </div>
+        <div class="practice">
+          <h2>
+            What I Do <svg aria-hidden="true"><use href="#shineIcon" /></svg>
+          </h2>
+          <div class="skills">
+            <div>
+              <span
+                ><svg class="icon" aria-hidden="true">
+                  <rect x="2" y="3" width="20" height="15" rx="2" />
+                  <path d="m9 8-3 2.5L9 13m6-5 3 2.5-3 2.5M8 21h8m-4-3v3" /></svg
+              ></span>
+              <h3>Frontend</h3>
+              <p>I build responsive interfaces with React, JavaScript, HTML and CSS.</p>
+            </div>
+            <div>
+              <span
+                ><svg class="icon" aria-hidden="true">
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0" /></svg
+              ></span>
+              <h3>Backend</h3>
+              <p>I use Node.js and MongoDB to connect web forms to stored data.</p>
+            </div>
+            <div>
+              <span
+                ><svg class="icon" aria-hidden="true">
+                  <path d="M3 8V3h5m8 0h5v5m0 8v5h-5m-8 0H3v-5M5 12q7-10 14 0-7 10-14 0Z" />
+                  <circle cx="12" cy="12" r="1.6" /></svg
+              ></span>
+              <h3>Computer Vision</h3>
+              <p>I prepare images for classification with Python and OpenCV.</p>
+            </div>
+            <div>
+              <span
+                ><svg class="icon" aria-hidden="true"><path d="M7 6 1 12l6 6m10-12 6 6-6 6M14 3l-4 18" /></svg
+              ></span>
+              <h3>Programming</h3>
+              <p>I use Java and Python to work with data structures and object-oriented design.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="about">
+        <div class="story">
+          <h2>
+            About Me <svg aria-hidden="true"><use href="#shineIcon" /></svg>
+          </h2>
+          <p>
+            I’m Vachaspati, a Bachelor of Computer Applications student at Netaji Subhash Engineering College
+            in Kolkata. I like working on both sides of a web app, from the form someone fills out to the code
+            that saves their information.
+          </p>
+          <p>
+            My SIH 2025 project took me into computer vision. I worked on the steps between uploading a photo
+            and getting a prediction, including how to improve the image before the model sees it.
+          </p>
+          <div class="signature">Vachaspati Dinbandhu</div>
+        </div>
+        <div class="journey">
+          <details open>
+            <summary>
+              <svg class="icon" aria-hidden="true">
+                <path d="m1 9 11-5 11 5-11 5Zm4 2v6q7 5 14 0v-6m3-1v7" /></svg
+              >Education
+            </summary>
+            <div class="timeline">
+              <div>
+                <small>2023 – 2027</small>
+                <h3>Netaji Subhash Engineering College</h3>
+                Bachelor of Computer Applications<br />7.4 GPA as of May 2026
+              </div>
+              <div>
+                <small>2020 – 2022</small>
+                <h3>S.R DAV Public School</h3>
+                Higher Secondary · Physics, Chemistry & Maths · 85%
+              </div>
+            </div>
+          </details>
+          <details>
+            <summary>
+              <svg class="icon" aria-hidden="true">
+                <circle cx="12" cy="9" r="7" />
+                <path d="m8 15-2 7 6-3 6 3-2-7" /></svg
+              >Certifications
+            </summary>
+            <ul>
+              <li>Certified Sales Professional (CSP)</li>
+              <li>Customer Relationship Management (CRM)</li>
+              <li>Sales Training Certification</li>
+            </ul>
+          </details>
+          <details>
+            <summary>
+              <svg class="icon" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <ellipse cx="12" cy="12" rx="4" ry="10" />
+                <path d="M2 12h20" /></svg
+              >Languages
+            </summary>
+            <ul>
+              <li>English · Fluent</li>
+              <li>Hindi · Fluent</li>
+              <li>Bengali · Intermediate</li>
+            </ul>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <div class="contactTop">
+          <div>
+            <h2>
+              Let’s get in touch <svg aria-hidden="true"><use href="#shineIcon" /></svg>
+            </h2>
+            <p>
+              Have a question about a project or an opportunity in mind?<br />
+              Send me an email or connect with me on LinkedIn.
+            </p>
+            <div class="contacts">
+              <a href="mailto:vachaspati194@gmail.com"
+                ><svg class="icon" aria-hidden="true"><use href="#mail" /></svg>vachaspati194@gmail.com</a
+              ><button class="round" id="copy" aria-label="Copy email address">
+                <svg class="icon" aria-hidden="true">
+                  <rect x="8" y="8" width="13" height="13" rx="2" />
+                  <path d="M16 5V3H3v13h2" />
+                </svg></button
+              ><span role="status"></span
+              ><a href="https://www.linkedin.com/in/vachaspati-dinbandhu-205818357/"
+                >LinkedIn <svg class="icon" aria-hidden="true"><use href="#arrow" /></svg
+              ></a>
+              <a href="https://github.com/vachaspati-dinbandhu" target="_blank" rel="noopener noreferrer">GitHub <svg class="icon" aria-hidden="true"><use href="#arrow" /></svg></a>
+            </div>
+          </div>
+          <svg class="flight" viewBox="0 0 300 180" aria-hidden="true">
+            <use href="#plane" x="189" y="7" width="97" height="88" />
+            <path d="M5 157c43-1 144-42 123-69s-82 62 7 48q49-9 72-59" />
+          </svg>
+        </div>
+        <div class="end">
+          <a class="logo" href="#home"
+            ><svg aria-hidden="true"><use href="#logo" /></svg>Vachaspati</a
+          ><span>© <span id="year"></span> Vachaspati Dinbandhu</span><a href="#home">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+    <dialog id="portal" aria-labelledby="portal-title">
+      <form method="dialog"><button aria-label="Close" class="round close">×</button></form>
+      <div class="cover bridge"></div>
+      <div class="body">
+        <small>Concept preview · Full-stack web app</small>
+        <h2 id="portal-title">Opportunity Bridge</h2>
+        <p>
+          Job seekers need a way to prepare applications. Employers need a separate space to manage
+          opportunities. Our portal brought the two sides together.
+        </p>
+        <h3>My contribution</h3>
+        <ul>
+          <li>Developed features for both the applicant and employer parts of the portal.</li>
+          <li>Helped integrate a chatbot so users could ask questions while using the site.</li>
+          <li>
+            Worked on an automated résumé builder that turns applicant information into a formatted document.
+          </li>
+        </ul>
+        <ul class="tags">
+          <li>HTML & CSS</li>
+          <li>JavaScript</li>
+          <li>React</li>
+          <li>Node.js</li>
+          <li>MongoDB</li>
+        </ul>
+        <button class="primary" data-open="resume">
+          Try the résumé demo <svg class="icon" aria-hidden="true"><use href="#arrow" /></svg>
+        </button>
+      </div>
+    </dialog>
+    <dialog id="animal" aria-labelledby="animal-title">
+      <form method="dialog"><button aria-label="Close" class="round close">×</button></form>
+      <div class="cover cattle"></div>
+      <div class="body">
+        <small>Concept preview · SIH 2025</small>
+        <h2 id="animal-title">Animal Classification</h2>
+        <p>
+          Can a photo tell us whether an animal is cattle or buffalo? For SIH 2025, I worked on an image
+          classification system for agricultural applications.
+        </p>
+        <h3>How I contributed</h3>
+        <ol>
+          <li>
+            <b>Prepare the photo.</b> I worked on preprocessing and enhancing uploaded images before
+            classification.
+          </li>
+          <li>
+            <b>Identify the animal.</b> I helped develop the process for assigning an image to the cattle or
+            buffalo category.
+          </li>
+          <li>
+            <b>Explain the result.</b> I worked on connecting the prediction to information about that animal
+            type.
+          </li>
+        </ol>
+        <ul class="tags">
+          <li>Python</li>
+          <li>TensorFlow / PyTorch</li>
+          <li>OpenCV</li>
+          <li>MediaPipe</li>
+        </ul>
+      </div>
+    </dialog>
+    <dialog id="resume" aria-labelledby="resume-title">
+      <form method="dialog"><button aria-label="Close" class="round close">×</button></form>
+      <div class="body">
+        <h2 id="resume-title">Résumé Builder</h2>
+        <p>
+          Try this demo inspired by Opportunity Bridge. Your entries stay in this browser tab. Choose “Save as
+          PDF” in the print window for a digital copy.
+        </p>
+        <div class="editor">
+          <form id="inputs">
+            <label
+              >Full name<input
+                name="person"
+                maxlength="45"
+                autocomplete="name"
+                placeholder="Your full name"
+                required
+            /></label>
+            <label>Role<input name="role" maxlength="48" placeholder="Software developer" required /></label>
+            <label
+              >Email<input
+                name="email"
+                type="email"
+                maxlength="65"
+                autocomplete="email"
+                placeholder="you@example.com"
+                required
+            /></label>
+            <label>Education<input name="school" maxlength="90" placeholder="Degree and school" /></label>
+            <label>Skills<input name="skills" maxlength="120" placeholder="Python, React, CSS" /></label>
+            <label
+              >Project or experience<textarea
+                name="work"
+                maxlength="350"
+                rows="3"
+                placeholder="Describe your contribution"
+              ></textarea>
+            </label>
+            <div class="actions">
+              <button class="primary" type="submit">Print / Save PDF</button
+              ><button type="reset" class="textLink">Clear</button>
+            </div>
+          </form>
+          <div class="preview">
+            <small>Live preview</small>
+            <div id="sheet">
+              <h3 data-value="person"></h3>
+              <b data-value="role"></b>
+              <div data-value="email"></div>
+              <hr />
+              <section>
+                <h4>Education</h4>
+                <div data-value="school"></div>
+              </section>
+              <section>
+                <h4>Skills</h4>
+                <div data-value="skills"></div>
+              </section>
+              <section>
+                <h4>Experience</h4>
+                <div data-value="work"></div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </div>
+    </dialog>
+    <script src="script.js"></script>
+  </body>
+</html>
